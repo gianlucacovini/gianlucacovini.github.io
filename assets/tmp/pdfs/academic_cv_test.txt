@@ -1,0 +1,219 @@
+Gianluca Covini
+                                                                            # gianluca.covini@phd.unibocconi.it
+PhD Student in Statistics and Computer Science                                        gianlucacovini.github.io
+Bocconi University                                                                            § gianlucacovini
+
+
+
+
+                     Research Profile
+My current research focuses on entropic optimal transport, with an emphasis on variational methods
+and gradient-flow formulations. More broadly, I am interested in problems in statistics, optimization,
+and operations research that can be studied using tools from the calculus of variations and differential
+geometry.
+
+Current Research
+
+                     Sinkhorn Graph Propagation. In collaboration with Hugo Lavenant, Bocconi
+                     University. We study a variational propagation problem on graphs involving
+                     Sinkhorn divergences, using variational methods, gradient-flow formulations, and
+                     numerical algorithms.
+
+Publications and Preprints
+
+              [1] Gianluca Covini, Denis Antipov, Carola Doerr. Enhancing Parameter Control Policies
+                  with State Information. Proceedings of the Foundations of Genetic Algorithms (FOGA
+                  2025), Leiden, Netherlands, 2025. arXiv:2507.08368.
+
+Research Software
+
+                     SlicedWasserstein.jl, Author and maintainer of a registered Julia package for sliced
+                     Wasserstein distances.
+
+Talks and Presentations
+
+       Feb 2025 Dynamic Parameter Policies for Randomized Local Search, ROADEF 2025 –
+                Conference of the French Operations Research Society, Champs-sur-Marne, France
+                     Presented master’s thesis research on dynamic parameter policies for randomized local search
+                     on the LeadingOnes problem. Abstract published in the ROADEF 2025 Book of Abstracts.
+       Jan 2025 Variational Inference via Wasserstein Gradient Flows, WIAS Berlin, Seminar
+                Series “Modern Methods in Applied Stochastics and Nonparametric Statistics”, Online
+                     Presented the paper by Lambert et al., Variational Inference via Wasserstein Gradient Flows,
+                     in a public seminar of the WIAS research group Stochastic Algorithms and Nonparametric
+                     Statistics.
+
+
+
+
+                                                                                                             1/5
+                Education
+    Sep 2025 – PhD in Statistics and Computer Science, Bocconi University, Milan, Italy
+       present ○ Advisor: Prof. Hugo Lavenant.
+                ○   Expected completion: 2030.
+                ○   Selected coursework (GPA: A): Measure Theory and Optimal Transport; Probability Theory
+                    and Stochastic Processes; Statistical Theory; Theoretical Computer Science; Programming;
+                    Computational Statistics (audit).
+Sep 2022 – Feb MSc in Mathematics, University of Pavia, Pavia, Italy, 110/110 cum laude; GPA:
+          2025 29.5/30
+                ○ Selected coursework: Functional Analysis; Advanced Probability; Stochastic Processes;
+                  Foundations of Geometry; Mathematical Finance; Econometrics; Machine Learning; Finite
+                  Element Method; Dynamical Systems.
+                ○ Audited courses: Advanced Functional Analysis; Evolution Equations; Calculus of Varia-
+                  tions.
+                ○ Master’s thesis: Dynamic Parameter Policies for LeadingOnes on Enhanced State Spaces,
+                  supervised by Prof. Carola Doerr (Sorbonne Université/CNRS) and Prof. Stefano Gualandi
+                  (University of Pavia).
+Sep 2022 – Jul Merit-Based Programme, Almo Collegio Borromeo, Pavia, Italy
+         2024 ○ Courses attended: Optimal Transport for Optimization; Fuzzy Logic; Introduction to
+                  Stochastic Differential Equations; Quantitative Methods for Art.
+                ○ Co-organized courses: Machine Learning for Healthcare Management; Seminar Series in
+                  Mathematics.
+                ○ Reading groups: Hausdorff Measure and Fractals; Laplacian Eigenvalues, supervised by
+                  Prof. Dario Mazzoleni.
+Oct 2019 – Sep BSc in Mathematics, University of Pavia, Pavia, Italy, 110/110 cum laude; GPA:
+          2022 29.8/30
+                ○ Selected coursework: Mathematical Analysis; Linear Algebra; Algebra; Geometry; Proba-
+                  bility; Mathematical Statistics; Numerical Analysis; Optimization; Data Analysis.
+                ○ Bachelor’s thesis: Ewens Sampling Formula and its Applications to the Study of Population
+                  Biodiversity, supervised by Prof. Emanuele Dolera.
+
+
+
+
+                                                                                                        2/5
+                   Research Experience
+May 2025 – Dec Research Collaboration on Optimal Transport in Bayes’ Rule, Remote
+          2025 ○ Collaborated informally with Carlo Ciliberto (UCL) on Bayes’ Rule via Entropic Approximation
+                       of the Knothe–Rosenblatt Rearrangement.
+Oct 2024 – Dec Survey on Distributionally Robust Optimization, Remote collaboration
+          2024 ○ Surveyed submodular functions for distributionally robust optimization in an informal
+                     research collaboration.
+                   ○ Supervisors: Prof. Angelos Georghiou (University of Cyprus) and Prof. Rosario Paradiso
+                     (VU Amsterdam).
+                   ○ Outcome: survey report.
+
+ Jul 2024 – Aug Statistics Summer Research Intern, Statistical Laboratory, University of Cambridge,
+           2024 Cambridge, UK
+                   ○ Studied statistical properties of stochastic optimization problems arising in causal
+                     statistics.
+                   ○ Supervisors: Prof. Qingyuan Zhao and Tobias Freidling.
+                   ○ Outcome: research report.
+
+Mar 2024 – Sep Research Intern in Operations Research, LIP6 – Sorbonne Université/CNRS, Paris,
+          2024 France
+                   ○ Investigated dynamic algorithm configuration, developing optimal parameter policies for
+                     genetic algorithms.
+                   ○ Supervisor: Prof. Carola Doerr.
+                   ○ Outcomes: Master’s thesis; conference paper.
+
+Aug 2023 – Mar Machine Learning Researcher, Sphaera, Hybrid
+          2024 ○ Developed a player-tracking algorithm for five-a-side football using computer vision and
+                     deep-learning tools.
+                   ○ Supervisors: Dr. Mirko Messori and Dr. Giuseppe Roberto Marseglia.
+                   ○ Outcome: research report; the resulting implementation is proprietary.
+
+
+
+                   Teaching Experience
+Oct 2021 – Sep Teaching Assistant, Bocconi University, Milan, Italy
+          2025 Teaching assistant for Mathematical Analysis I and Algebraic and Topological Methods.
+                   Instructors: Prof. Giuseppe Savaré, Prof. Elia Brué, Prof. Federico Vegni.
+Oct 2021 – Sep Academic Tutor, University of Pavia, Pavia, Italy
+          2025 Tutored Calculus for the Engineering bachelor’s programme and Probability for the Artificial
+                   Intelligence and Mathematics bachelor’s programmes. Instructors: Prof. Elisabetta Rocca,
+                   Prof. Abramo Agosti, Prof. Emanuele Dolera, and Prof. Carlo Orrieri.
+Oct 2023 – Dec Lecturer – Advanced Computational Statistics, Almo Collegio Borromeo, Pavia,
+          2023 Italy
+                   Designed and taught the course Advanced Computational Statistics, covering theory and
+                   applications to real-world data using R. Supervisor: Prof. Emanuele Dolera.
+
+
+
+
+                                                                                                         3/5
+           Advanced Schools and Workshops
+     2026 Nov Optimal Transport and Applications, CRM De Giorgi, Pisa, Italy.
+          Jul      Causality and Graphical Models Summer School, Bocconi–StatML, Como,
+          Italy.
+          May Mathematical Foundations of Machine Learning, CIRM, Vason, Italy.
+          Dynamics, geometry, and theoretical guarantees for neural networks and statistical
+          models from an analytical perspective.
+     2025 Jul      Summer School in Analysis and Machine Learning, Festum Pi, Chania,
+          Greece. Kinetic theory, stability of optimal transport, and diffusion models.
+          Jun      Theoretical Foundations of Machine Learning, MaLGa Center, University
+          of Genoa, Genoa, Italy. Statistical learning theory, kernel methods, neural networks,
+          optimization, RKHS, convex analysis, and generalization.
+          Jun      Variational Methods and Non-Smooth Geometric Structures with Ap-
+          plications, Bocconi University, Milan, Italy. PRIN Workshop: “Gradient Flows and
+          Non-Smooth Geometric Structures with Applications to Optimization and Machine
+          Learning”.
+          Apr      Computational Optimal Transport and Missing Values, Bocconi–StatML,
+          Windsor, UK. Computational optimal transport (Gabriel Peyré) and statistical learning
+          with missing values.
+     2024 Dec PhD Winter School on Advanced Stochastic Optimization, NTNU, Trond-
+          heim, Norway. Mixed-integer stochastic programming, decision-making under uncer-
+          tainty, distributionally robust optimization, and stochastic dual dynamic programming.
+          Jun      2nd Copenhagen PhD School of Stochastic Programming, University of
+          Copenhagen, Copenhagen, Denmark. Stochastic programming, multistage models,
+          bounding techniques, scenario generation, and decision-dependent uncertainty.
+     2020 Sep      Intensive School in Data Science, ISAGS, University of Pavia, Pavia, Italy.
+          Machine learning and applications in chemistry, genomics, and neuroscience.
+
+           Scholarships, Honors and Awards
+2024–2026 Funded participation in selected schools and workshops, including Mathematical
+          Foundations of Machine Learning (CIRM), StatML – Bocconi Spring School, Festum
+          Pi, Applied Mathematics School at KAUST, PhD School in Stochastic Programming
+          at the University of Copenhagen.
+     2025 Full PhD Scholarship, Bocconi University.
+     2024 Merit-Based Scholarship, Associazione Alunni Almo Collegio Borromeo.
+     2024 Fully funded research stay, Corpus Christi College, University of Cambridge.
+     2024 Erasmus+ Traineeship Grant for research internship at LIP6, Sorbonne Univer-
+          sité/CNRS, Paris.
+     2024 Research residence, Maison de l’Italie, Cité Internationale Universitaire de Paris.
+
+
+
+
+                                                                                            4/5
+                     Skills and Languages
+   Programming Python, Julia, R, MATLAB.
+        Scientific NumPy, pandas, PyTorch, OpenCV, Matplotlib; multiprocessing.
+       computing
+   Optimization      Pyomo, Gurobi, CPLEX.
+  Research tools     Git, LATEX, Linux; basic experience with HPC and AWS.
+    Other tools      Excel, WordPress.
+     Languages       Italian: native; English: C1; French: B1.
+
+Certifications
+
+
+        Oct 2024 TOEFL iBT 106/120 (C1), ETS.
+        Oct 2024 GRE General Test, ETS: Quantitative 168, Verbal 162.
+                     Additional certifications: Getting Started with Deep Learning (NVIDIA, 2023); IBM
+                     Data Science (Coursera, 2021); DELF B1 (Ministère de l’Éducation Nationale, 2016).
+
+                     Additional Experience
+Feb 2026 – May Member of the Scientific Committee, Associazione Alumni Taramelli
+          2026 Served on the scientific committee of a project for secondary-school students.
+ Oct 2022 – Oct Auditor & Data Analyst, JE Italy
+           2023 Monitored and analyzed confederation data; provided audit consulting services for junior
+                     enterprises.
+  Jul 2022 – Sep Volunteer, Sant’Egidio – Youth for Peace, Pavia, Italy
+            2022 Organized recreational activities for children in difficult situations and activities supporting
+                     school engagement and dropout prevention.
+May 2021 – Sep IT Consultant, JECO Pavia, Pavia, Italy
+          2023 Data management and digitalization projects for SMEs. As Head of IT (Sep 2021 – Oct
+                     2022), led the IT team and coordinated annual planning using OKRs.
+ Oct 2020 – Sep Activity Manager, Entrepreneurship Club Pavia, Pavia, Italy
+           2021 Organized public events with entrepreneurs and start-up founders; managed internal activities.
+ Oct 2018 – Sep Co-Founder and Board Member, The Most Maiorum, Pavia, Italy
+           2021 Organized cultural and charity events.
+
+
+
+
+Last updated: December 1, 2026
+
+
+                                                                                                             5/5
+

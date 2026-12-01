@@ -1,0 +1,131 @@
+GIANLUCA COVINI
+PhD Student in Statistics and Computer Science
+Bocconi University
+email:  mailto:gianluca.covini@phd.unibocconi.it   homepage:  https://gianlucacovini.github.io   github:  https://github.com/gianlucacovini   location:  Milan, Italy
+I am a second-year PhD student at Bocconi University, advised by Prof. Hugo Lavenant. My current research focuses
+on entropic optimal transport, using tools from the calculus of variations and gradient ﬂows. My broader interests lie in
+statistics, optimization, and diﬀerential geometry.
+
+
+EDUCATION                                                                                           RESEARCH
+PhD in Statistics and Computer Science
+Bocconi University                                                                                  Current Project
+z Sep 2025 – present                                                      * Milan, Italy
+
+• Advisor: Prof. Hugo Lavenant.                                                                     Sinkhorn Graph Propagation, joint with Prof. Hugo
+• GPA: A. Expected completion: 2030.                                                                Lavenant. We study variational propagation problems on
+• Selected coursework: Measure Theory and Optimal                                                   graphs involving Sinkhorn divergences, using variational
+  Transport; Probability Theory and Stochastic Processes;                                           methods, gradient-ﬂow formulations, and numerical
+  Statistical Theory.                                                                               algorithms.
+
+                                                                                                    Publication
+MSc in Mathematics
+University of Pavia
+                                                                                                    G. Covini, D. Antipov, C. Doerr. Enhancing Parameter Con-
+z Sep 2022 – Feb 2025                                                     * Pavia, Italy
+                                                                                                    trol Policies with State Information. FOGA 2025. Preprint.
+110/110 cum laude; GPA: 29.5/30
+• Selected coursework: Functional Analysis; Advanced                                                Research Software
+  Probability; Stochastic Processes; Machine Learning.
+• Audited courses: Advanced Functional Analysis; Evolu-                                             SlicedWasserstein.jl: a registered Julia package for sliced
+  tion Equations; Calculus of Variations.                                                           Wasserstein distances and applications to clustering. Au-
+• Thesis: Dynamic Parameter Policies for LeadingOnes in                                             thor and maintainer.
+  Enhanced State Spaces, supervised by Prof. Carola Do-
+  err and Prof. Stefano Gualandi.                                                                   Selected Talks
+
+Merit-Based Programme                                                                               ROADEF 2025 (Feb 2025): MSc thesis research on dy-
+Almo Collegio Borromeo                                                                              namic parameter policies for randomized local search.
+z Sep 2022 – Jul 2024                                                     * Pavia, Italy            Slides; abstract.
+• Advanced courses in optimal transport and stochastic                                              WIAS Berlin (Jan 2025, online): expository talk on Lam-
+  diﬀerential equations; reading groups in analysis and                                             bert et al., Variational Inference via Wasserstein Gradient
+  geometry.                                                                                         Flows. Slides.
+• Co-organized a mathematics seminar series and a
+  course in machine learning.                                                                       TEACHING
+                                                                                                    Teaching Assistant
+BSc in Mathematics                                                                                  Bocconi University
+University of Pavia                                                                                   z A.Y. 2026–2027
+z Oct 2019 – Sep 2022                                                     * Pavia, Italy
+                                                                                                    Mathematical Analysis I – Module 1; Algebraic and Topologi-
+110/110 cum laude; GPA: 29.8/30                                                                     cal Methods; Mathematics Preparatory Course.
+• Thesis: Ewens Sampling Formula and its Applications to
+                                                                                                    Academic Tutor
+  the Study of Population Biodiversity, supervised by Prof.                                         University of Pavia
+  Emanuele Dolera.
+                                                                                                      z Oct 2021 – Sep 2025
+                                                                                                    Mathematical Analysis I and II for Engineering; Probabil-
+                                                                                                    ity and Statistics for Artiﬁcial Intelligence; Probability Ele-
+                                                                                                    ments for Mathematics.
+                                                                                                    Lecturer
+                                                                                                    Almo Collegio Borromeo
+                                                                                                      z Oct – Dec 2023
+                                                                                                    Designed and taught Advanced Computational Statistics,
+                                                                                                    combining statistical theory and applications in R.
+
+
+
+Gianluca Covini | Short CV                                                                                                                                              1/2
+UNDERGRADUATE RESEARCH                                                 ATTENDED SCHOOLS
+                                                                       AND WORKSHOPS
+Research Collaboration in Optimal Transport
+with Prof. Carlo Ciliberto                                             • 2026: Optimal Transport and Applications (CRM De
+z May – Dec 2025                                          * Remote       Giorgi); Causality and Graphical Models Summer
+Explored entropic approximations of the Knothe–                          School (Bocconi–StatML); Mathematical Foundations
+Rosenblatt rearrangement for posterior sampling in                       of Machine Learning (CIRM).
+Bayesian inference.                                                    • 2025: Variational Methods and Non-Smooth Geomet-
+                                                                         ric Structures with Applications (Bocconi); Summer
+                                                                         School in Analysis and Machine Learning (Festum Pi);
+Survey on Distributionally Robust Optimization
+                                                                         Theoretical Foundations of Machine Learning (MaLGa);
+Remote collaboration
+                                                                         Computational Optimal Transport and Missing Values
+z Oct – Dec 2024
+                                                                         (Bocconi–StatML).
+Studied submodular functions in distributionally robust                • 2024: PhD Winter School on Advanced Stochastic Op-
+optimization with Prof. Angelos Georghiou and Prof.                      timization (NTNU); 2nd Copenhagen PhD School of
+Rosario Paradiso. Survey report.                                         Stochastic Programming.
+                                                                       • 2020: Intensive School in Data Science and Biological
+Statistics Summer Research Intern                                        Applications (ISAGS, Pavia).
+Statistical Laboratory, University of Cambridge
+z Jul – Aug 2024                                    * Cambridge, UK    AWARDS AND FUNDING
+Studied statistical properties of stochastic optimiza-
+tion problems in causal statistics, supervised by Prof.                • Full PhD Scholarship, Bocconi University (2025).
+Qingyuan Zhao and Dr. Tobias Freidling. Research report.               • Funded research stay, Corpus Christi College, Cam-
+                                                                         bridge (2024).
+Research Intern in Operations Research                                 • Erasmus+ Traineeship Grant for research at LIP6, Sor-
+LIP6 – Sorbonne Université/CNRS                                          bonne Université/CNRS (2024).
+z Mar – Jul 2024                                     * Paris, France   • Merit-Based Scholarship, Associazione Alunni Almo
+                                                                         Collegio Borromeo (2024).
+Developed parameter-control policies for randomized
+                                                                       • Funded participation in attended schools and work-
+search algorithms in dynamic algorithm conﬁguration,
+                                                                         shops (2024–2026).
+supervised by Prof. Carola Doerr. This work led to my
+MSc thesis and the FOGA 2025 paper.
+                                                                       SKILLS AND LANGUAGES
+Machine Learning Researcher                                            Programming: Python, Julia, R, MATLAB.
+Sphaera
+                                                                       Scientiﬁc computing: NumPy, pandas, PyTorch, OpenCV,
+z Aug 2023 – Mar 2024                                     * Hybrid
+                                                                       Matplotlib.
+Developed a computer-vision player-tracking algorithm
+                                                                       Optimization and tools: Pyomo, Gurobi, CPLEX; Git, LATEX,
+for ﬁve-a-side football, supervised by Dr. Mirko Messori
+                                                                       Linux.
+and Dr. Giuseppe Roberto Marseglia. Research report;
+proprietary implementation.                                            Languages: Italian (native), English (C1), French (B1).
+
+                                                                       OTHER ACTIVITIES
+                                                                       Scientiﬁc Committee Member, Associazione Alumni
+                                                                       Taramelli (2026): project for secondary-school students.
+                                                                       IT Consultant; Head of IT, JECO Pavia (2021–2023): digi-
+                                                                       talization for SMEs and team leadership.
+                                                                       Auditor and Data Analyst, JE Italy (2022–2023): data
+                                                                       analysis and audit support for junior enterprises.
+
+Extended CV and research materials on my website.                                                       Last updated: December 1, 2026
+
+
+
+
+Gianluca Covini | Short CV                                                                                                         2/2
+

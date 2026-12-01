@@ -1,13 +1,13 @@
 \documentclass[10pt,a4paper,ragged2e,withhyper]{altacv}
 
-\geometry{left=1cm,right=1cm,top=0.5cm,bottom=0.35cm}
+\geometry{left=1.3cm,right=1.3cm,top=1.15cm,bottom=1.25cm}
 \usepackage{paracol}
-\usepackage{microtype}
+\usepackage{microtype}\setlength{\emergencystretch}{2em}
 \usepackage{iftex}
 
 % Equal-width columns on both pages.
 \columnratio{0.50}
-\setlength{\columnsep}{0.5cm}
+\setlength{\columnsep}{0.7cm}
 
 % Typography and colour system, kept close to the visual language of AltaCV.
 \ifPDFTeX
@@ -32,12 +32,12 @@
 \colorlet{subheading}{IFMediumGrey}
 \colorlet{accent}{IFLightBlue}
 \colorlet{emphasis}{IFMediumGrey}
-\colorlet{body}{IFGrey}
+\colorlet{body}{IFMediumGrey}
 
 \renewcommand{\namefont}{\Huge\bfseries}
 \renewcommand{\taglinefont}{\large\bfseries}
 \renewcommand{\personalinfofont}{\footnotesize}
-\renewcommand{\cvsectionfont}{\LARGE\bfseries}
+\renewcommand{\cvsectionfont}{\Large\bfseries}
 \renewcommand{\cvsubsectionfont}{\large\bfseries}
 
 % Clear second-level heading: visible in narrow columns, but subordinate to sections.
@@ -46,7 +46,7 @@
   {\color{IFDarkBlue}\cvsubsectionfont #1\par}%
   \vspace{0.12em}%
   {\color{IFLightBlue}\rule{0.34\linewidth}{0.9pt}\par}%
-  \vspace{0.28em}%
+  \vspace{0.35em}%
 }
 \renewcommand{\cvItemMarker}{{\small\textbullet}}
 
@@ -62,7 +62,7 @@
     \ifstrempty{#3}{}{\cvDateMarker~#3}%
     \ifstrempty{#4}{}{\hfill\cvLocationMarker~#4}%
   }%
-  \par\vspace{0.28em}\normalsize
+  \par\vspace{0.35em}\normalsize
 }
 
 \name{Gianluca Covini}
@@ -74,202 +74,186 @@
   \location{Milan, Italy}
 }
 
+
+% Keep hyperlinks discreet and maintain a quiet running footer.
+\hypersetup{hidelinks}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\scriptsize\color{body}Gianluca Covini \enspace | \enspace Short CV}
+\fancyfoot[R]{\scriptsize\color{body}\thepage/2}
+\setlength{\footskip}{0.6cm}
+
 \begin{document}
+\pagestyle{fancy}
 \makecvheader
 
+\noindent
+I am a \textbf{second-year PhD student} at \href{https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science}{Bocconi University}, advised by
+\href{https://hugolav.github.io/}{\textbf{Prof. Hugo Lavenant}}. My current research focuses on
+\textbf{entropic optimal transport}, using tools from the \emph{calculus of variations and gradient flows}.
+My broader interests lie in statistics, optimization, and differential geometry.
+
+\medskip
 \begin{paracol}{2}
 
-% ================================================================
-% PAGE 1 — LEFT COLUMN: EDUCATION
-% ================================================================
+% PAGE 1: background, current activities, and teaching.
 \cvsection{Education}
 
-\compactevent{PhD in Statistics and Computer Science}{Bocconi University}{Sep 2025 -- Jan 2030}{Milan, Italy}
+\compactevent{PhD in Statistics and Computer Science}{\href{https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science}{Bocconi University}}{Sep 2025 -- present}{Milan, Italy}
 \begin{itemize}
-  \item \textbf{Advisor:} Prof. Hugo Lavenant.
-  \item Research topics: entropic optimal transport.
-  \item Selected coursework: Measure Theory and Optimal Transport; Probability and Stochastic Processes; Statistical Theory. \textit{GPA: A}.
+  \item \textbf{Advisor:} \href{https://hugolav.github.io/}{\textbf{Prof. Hugo Lavenant}}.
+  \item \textbf{GPA: A}. Expected completion: 2030.
+  \item \textbf{Selected coursework:} Measure Theory and Optimal Transport; Probability Theory and Stochastic Processes; Statistical Theory.
 \end{itemize}
 
 \compactdivider
 
-\compactevent{MSc in Mathematics}{University of Pavia}{Sep 2022 -- Feb 2025}{Pavia, Italy}
-\textit{110/110 cum laude; GPA: 29.5/30}
+\compactevent{\href{https://matematica.unipv.it/didattica/corsi-di-laurea/laurea-magistrale-in-matematica/}{MSc in Mathematics}}{\href{https://matematica.unipv.it/en/homepage/}{University of Pavia}}{Sep 2022 -- Feb 2025}{Pavia, Italy}
+110/110 \emph{cum laude}; \textbf{GPA: 29.5/30}
 \begin{itemize}
-  \item Selected coursework: Functional Analysis; Advanced Probability; Stochastic Processes; Machine Learning.
-  \item Additional coursework: Advanced Functional Analysis; Evolution Equations; Calculus of Variations.
-  \item Thesis: \textit{Dynamic Parameter Policies for LeadingOnes on Enhanced State Spaces}.
-  \item Supervisors: Prof. Carola Doerr and Prof. Stefano Gualandi.
+  \item \textbf{Selected coursework:} Functional Analysis; Advanced Probability; Stochastic Processes; Machine Learning.
+  \item \textbf{Audited courses:} Advanced Functional Analysis; Evolution Equations; Calculus of Variations.
+  \item \href{https://gianlucacovini.github.io/assets/files/Thesis/Master_Thesis___Gianluca_Covini_definitiva.pdf}{\textbf{Thesis:} \emph{Dynamic Parameter Policies for LeadingOnes in Enhanced State Spaces}}, supervised by \href{https://doerr.perso.lip6.fr/index.html}{\textbf{Prof. Carola Doerr}} and \href{https://mate.unipv.it/gualandi/}{\textbf{Prof. Stefano Gualandi}}.
 \end{itemize}
 
 \compactdivider
 
-\compactevent{Student, Merit-Based Programme}{Almo Collegio Borromeo}{Sep 2022 -- Jul 2024}{Pavia, Italy}
+\compactevent{Merit-Based Programme}{\href{https://www.collegioborromeo.it/}{Almo Collegio Borromeo}}{Sep 2022 -- Jul 2024}{Pavia, Italy}
 \begin{itemize}
-  \item Advanced courses in optimal transport and stochastic differential equations.
-  \item Co-organized a mathematics seminar series and a machine-learning course.
-  \item Reading groups on Hausdorff measure, fractals, and Laplacian eigenvalues.
+  \item Advanced courses in optimal transport and stochastic differential equations; reading groups in analysis and geometry.
+  \item Co-organized a mathematics seminar series and a course in machine learning.
 \end{itemize}
 
 \compactdivider
 
-\compactevent{BSc in Mathematics}{University of Pavia}{Oct 2019 -- Sep 2022}{Pavia, Italy}
-\textit{110/110 cum laude; GPA: 29.8/30}
+\compactevent{\href{https://matematica.unipv.it/laurea-in-matematica/}{BSc in Mathematics}}{\href{https://matematica.unipv.it/en/homepage/}{University of Pavia}}{Oct 2019 -- Sep 2022}{Pavia, Italy}
+110/110 \emph{cum laude}; \textbf{GPA: 29.8/30}
 \begin{itemize}
-  \item Core coursework topics: Analysis, Geometry, Algebra, Probability, Numerical Analysis.
-  \item Elective coursework: Mathematical Statistics; Optimization; Data Analysis.
-  \item Thesis: \textit{Ewens Sampling Formula and its Applications to the Study of Population Biodiversity}.
-  \item Supervisor: Prof. Emanuele Dolera.
+  \item \href{https://gianlucacovini.github.io/assets/files/Thesis/TesiSecondaVersione.pdf}{\textbf{Thesis:} \emph{Ewens Sampling Formula and its Applications to the Study of Population Biodiversity}}, supervised by \href{https://matematica.unipv.it/elenco/emanuele-dolera/}{\textbf{Prof. Emanuele Dolera}}.
 \end{itemize}
 
 \switchcolumn
 
-% ================================================================
-% PAGE 1 — RIGHT COLUMN: RESEARCH
-% ================================================================
 \cvsection{Research}
 
-\cvsubsection{Research Interests}
-My current field of research is \textbf{optimal transport}.
-More broadly, I am interested in studying problems from statistics and computation with tools from \emph{calculus of variations, gradient flows} and \emph{differential geometry}.
-
-\cvsubsection{Current Projects}
-\compactevent{Sinkhorn Propagation on Graphs}{with Hugo Lavenant, Bocconi University}{Ongoing}{}
-We study \textbf{variational propagation problems on graphs} involving Sinkhorn divergences, using \emph{variational methods}, \emph{gradient-flow formulations}, and \emph{numerical algorithms}.
-
-\smallskip
-\compactevent{Bayes Rule via Entropic Approximation of the Knothe--Rosenblatt Rearrangement}{with Carlo Ciliberto and Giulia Luise}{Ongoing}{}
-We study \textbf{entropic approximations of the Knothe--Rosenblatt rearrangement} for \emph{posterior sampling in Bayesian inference}.
+\cvsubsection{Current Project}
+\textbf{Sinkhorn Graph Propagation}, \emph{joint with} \href{https://hugolav.github.io/}{\textbf{Prof. Hugo Lavenant}}.
+We study \textbf{variational propagation problems on graphs} involving \emph{Sinkhorn divergences}, using variational methods, gradient-flow formulations, and numerical algorithms.
 
 \cvsubsection{Publication}
-G.C., D. Antipov, and C. Doerr. \textit{Enhancing Parameter Control Policies with State Information}. Proceedings of FOGA 2025. \href{https://arxiv.org/abs/2507.08368}{arXiv:2507.08368}.
+\textbf{G. Covini}, D. Antipov, \href{https://doerr.perso.lip6.fr/index.html}{C. Doerr}.
+\href{https://doi.org/10.1145/3729878.3746633}{\textit{Enhancing Parameter Control Policies with State Information}}.
+FOGA 2025. \href{https://arxiv.org/abs/2507.08368}{Preprint}.
 
 \cvsubsection{Research Software}
-\textbf{\href{https://github.com/gianlucacovini/SlicedWasserstein.jl}{\texttt{SlicedWasserstein.jl}}} --- registered Julia package for computing sliced Wasserstein distances and applications to clustering. Author and maintainer.
+\textbf{\href{https://github.com/gianlucacovini/SlicedWasserstein.jl}{SlicedWasserstein.jl}}:
+a registered Julia package for \href{https://gianlucacovini.github.io/SlicedWasserstein.jl/dev/}{\emph{sliced Wasserstein distances}} and applications to clustering. \textbf{Author and maintainer.}
 
 \cvsubsection{Selected Talks}
-\compactevent{Conference Presentation}{ROADEF 2025}{Feb 2025}{Champs-sur-Marne, France}
-Presented MSc thesis research on \textbf{dynamic parameter policies} for randomized local search on the \emph{LeadingOnes} problem; abstract published in the conference book of abstracts.
+\textbf{\href{https://roadef2025.org/}{ROADEF 2025}} (Feb 2025): MSc thesis research on \emph{dynamic parameter policies} for randomized local search. \href{https://gianlucacovini.github.io/assets/files/Talks/Presentation_ROADEF.pdf}{Slides}; \href{https://roadef2025.org/wp-content/uploads/2025/02/ROADEF2025_resumes.pdf}{abstract}.
 
 \smallskip
-\compactevent{PhD Position Candidate Talk}{WIAS Berlin}{Jan 2025}{Online}
-Presented Lambert et al., \textit{Variational Inference via Wasserstein Gradient Flows}, in the public seminar series \emph{``Modern Methods in Applied Stochastics and Nonparametric Statistics.''}
+\textbf{\href{https://www.wias-berlin.de/research/rgs/fg6/archiv/fgsem-ws-2425.jsp}{WIAS Berlin}} (Jan 2025, online): expository talk on Lambert et al., \emph{Variational Inference via Wasserstein Gradient Flows}. \href{https://gianlucacovini.github.io/assets/files/Talks/WIAS_PhD_presentation.pdf}{Slides}.
+
+\cvsection{Teaching}
+
+\compactevent{Teaching Assistant}{\href{https://gianlucacovini.github.io/teaching/\#at-bocconi-university}{Bocconi University}}{A.Y. 2026--2027}{}
+\href{https://didattica.unibocconi.it/ts/tsn_anteprima.php?IdPag=&anno=2027&cod_ins=30738}{\emph{Mathematical Analysis I -- Module 1}};
+\href{https://didattica.unibocconi.it/ts/tsn_anteprima.php?IdPag=6625&anno=2027&cod_ins=30758&ordin=IR}{\emph{Algebraic and Topological Methods}}.
+
+\smallskip
+\compactevent{Academic Tutor}{\href{https://matematica.unipv.it/en/homepage/}{University of Pavia}}{Oct 2021 -- Sep 2025}{}
+\href{https://gianlucacovini.github.io/teaching/\#at-university-of-pavia}{\emph{Mathematical Analysis I and II}} for Engineering; \href{https://gianlucacovini.github.io/teaching/\#at-university-of-pavia}{\emph{Probability and Statistics}} for Artificial Intelligence; \href{https://gianlucacovini.github.io/teaching/\#at-university-of-pavia}{\emph{Probability Elements}} for Mathematics.
+
+\smallskip
+\compactevent{Lecturer}{\href{https://www.collegioborromeo.it/}{Almo Collegio Borromeo}}{Oct -- Dec 2023}{}
+Designed and taught \href{https://gianlucacovini.github.io/teaching/\#at-collegio-borromeo}{\emph{Advanced Computational Statistics}}, combining statistical theory and applications in \textbf{R}.
 
 \end{paracol}
 
 \newpage
-\columnratio{0.50}
 \begin{paracol}{2}
 
-% ================================================================
-% PAGE 2 — LEFT COLUMN
-% ================================================================
+% PAGE 2: early research experience and complementary training.
 \cvsection{Undergraduate Research}
 
-\compactevent{Survey on Distributionally Robust Optimization}{Remote collaboration}{Oct 2024 -- Dec 2024}{Remote}
-\begin{itemize}
-  \item Studied the use of \emph{submodular functions} in the context of \textbf{distributionally robust optimization}.
-  \item Supervisors: Prof. Angelos Georghiou and Prof. Rosario Paradiso.
-  \item \href{https://gianlucacovini.github.io/assets/files/Reports/DRO_report.pdf}{Survey report}.
-\end{itemize}
+\compactevent{Research Collaboration in Optimal Transport}{with \href{https://cciliber.github.io/}{\textbf{Prof. Carlo Ciliberto}}}{May -- Dec 2025}{Remote}
+Explored \emph{entropic approximations} of the Knothe--Rosenblatt rearrangement for posterior sampling in Bayesian inference.
 
 \compactdivider
 
-\compactevent{Statistics Summer Research Intern}{Statistical Laboratory, University of Cambridge}{Jul 2024 -- Aug 2024}{Cambridge, UK}
-\begin{itemize}
-  \item Studied \textbf{statistical properties of stochastic optimization problems} arising in \emph{causal statistics}.
-  \item Supervisors: Prof. Qingyuan Zhao and Tobias Freidling.
-  \item \href{https://gianlucacovini.github.io/assets/files/Reports/stat_opt_report.pdf}{Research report}.
-\end{itemize}
+\compactevent{Survey on Distributionally Robust Optimization}{Remote collaboration}{Oct -- Dec 2024}{}
+Studied \textbf{submodular functions} in distributionally robust optimization with
+\href{https://www.ucy.ac.cy/directory/en/profile/ageorg07}{\textbf{Prof. Angelos Georghiou}} and
+\href{https://research.vu.nl/en/persons/rosario-paradiso/}{\textbf{Prof. Rosario Paradiso}}.
+\href{https://gianlucacovini.github.io/assets/files/Reports/DRO_report.pdf}{\emph{Survey report}.}
 
 \compactdivider
 
-\compactevent{Research Intern in Operations Research}{LIP6 -- Sorbonne Universit\'e/CNRS}{Mar 2024 -- Sep 2024}{Paris, France}
-\begin{itemize}
-  \item Developed \textbf{optimal parameter-control policies} for genetic algorithms in \emph{dynamic algorithm configuration}.
-  \item Supervisor: Prof. Carola Doerr.
-  \item Outcomes: MSc thesis and FOGA 2025 paper.
-\end{itemize}
+\compactevent{Statistics Summer Research Intern}{Statistical Laboratory, University of Cambridge}{Jul -- Aug 2024}{Cambridge, UK}
+Studied statistical properties of \textbf{stochastic optimization problems} in causal statistics, supervised by
+\href{https://www.statslab.cam.ac.uk/~qz280/}{\textbf{Prof. Qingyuan Zhao}} and
+\href{https://tobias-freidling.onrender.com/}{\textbf{Dr. Tobias Freidling}}.
+\href{https://gianlucacovini.github.io/assets/files/Reports/stat_opt_report.pdf}{\emph{Research report}.}
 
 \compactdivider
 
-\compactevent{Machine Learning Researcher}{Sphaera}{Aug 2023 -- Mar 2024}{Hybrid}
-\begin{itemize}
-  \item Developed a \textbf{computer-vision player-tracking algorithm} for five-a-side football.
-  \item Supervisors: Dr. Mirko Messori and Dr. Giuseppe Roberto Marseglia.
-  \item \href{https://gianlucacovini.github.io/assets/files/Reports/Relazione_Sphaera_compressed.pdf}{Research report}; implementation proprietary.
-\end{itemize}
+\compactevent{Research Intern in Operations Research}{\href{https://www.lip6.fr/}{LIP6 -- Sorbonne Universit\'e/CNRS}}{Mar -- Jul 2024}{Paris, France}
+Developed \textbf{parameter-control policies} for randomized search algorithms in dynamic algorithm configuration, supervised by
+\href{https://doerr.perso.lip6.fr/index.html}{\textbf{Prof. Carola Doerr}}.
+This work led to my \href{https://unitesi.unipv.it/handle/20.500.14239/28559}{MSc thesis} and the \href{https://doi.org/10.1145/3729878.3746633}{FOGA 2025 paper}.
 
-\cvsection{Teaching}
+\compactdivider
 
-\compactevent{Academic Tutor}{University of Pavia}{Oct 2021 -- Sep 2025}{Pavia, Italy}
-Teaching assistant for \textbf{Calculus} in Engineering and \textbf{Probability} in the Artificial Intelligence and Mathematics bachelor's programmes.
-
-\smallskip
-\compactevent{Lecturer, Advanced Computational Statistics}{Almo Collegio Borromeo}{Oct 2023 -- Dec 2023}{Pavia, Italy}
-Designed and taught a course combining \textbf{statistical theory} with applications to real-world data in \emph{R}.
+\compactevent{Machine Learning Researcher}{\href{https://sphaera.ai/}{Sphaera}}{Aug 2023 -- Mar 2024}{Hybrid}
+Developed a \textbf{computer-vision player-tracking algorithm} for five-a-side football, supervised by \textbf{Dr. Mirko Messori} and \textbf{Dr. Giuseppe Roberto Marseglia}.
+\href{https://gianlucacovini.github.io/assets/files/Reports/Relazione_Sphaera_compressed.pdf}{\emph{Research report}}; proprietary implementation.
 
 \switchcolumn
 
-% ================================================================
-% PAGE 2 — RIGHT COLUMN
-% ================================================================
-\cvsection{Summer Schools}
+\cvsection{Attended Schools\\and Workshops}
 \begin{itemize}
-  \item \textbf{2026}: Causality and Graphical Models (Bocconi--StatML); Mathematical Foundations of Machine Learning (CIRM).
-  \item \textbf{2025}: Analysis and Machine Learning (Festum Pi); Theoretical Foundations of Machine Learning (MaLGa); Computational Optimal Transport and Missing Values (Bocconi--StatML).
-  \item \textbf{2024}: Advanced Stochastic Optimization (NTNU); Copenhagen PhD School of Stochastic Programming.
+  \item \textbf{2026}: \href{https://indico.sns.it/event/137/}{Optimal Transport and Applications} (CRM De Giorgi); \href{https://bss2026.lakecomoschool.org/}{Causality and Graphical Models Summer School} (Bocconi--StatML); \href{https://sites.google.com/unitn.it/mfml-2026/home}{Mathematical Foundations of Machine Learning} (CIRM).
+  \item \textbf{2025}: \href{https://bidsa.unibocconi.eu/variational-methods-and-non-smooth-geometric-structures-applications}{Variational Methods and Non-Smooth Geometric Structures with Applications} (Bocconi); \href{https://www.festum-pi.eu/2025}{Summer School in Analysis and Machine Learning} (Festum Pi); \href{https://malga.unige.it/news/17223}{Theoretical Foundations of Machine Learning} (MaLGa); \href{https://statml.io/our-events/spring-school/}{Computational Optimal Transport and Missing Values} (Bocconi--StatML).
+  \item \textbf{2024}: \href{https://www.lnmb.nl/pages/newsannouncements/invitation_NCSP_2024.pdf}{PhD Winter School on Advanced Stochastic Optimization} (NTNU); \href{https://www.math.ku.dk/english/calendar/events/cssp_2/}{2nd Copenhagen PhD School of Stochastic Programming}.
+  \item \textbf{2020}: \href{https://news.unipv.it/?p=49552}{Intensive School in Data Science and Biological Applications} (ISAGS, Pavia).
 \end{itemize}
 
 \cvsection{Awards and Funding}
 \begin{itemize}
-  \item \textbf{Full PhD Scholarship}, Bocconi University (2025).
-  \item \textbf{Funded research stay}, Corpus Christi College, University of Cambridge (2024).
-  \item \textbf{Erasmus+ Traineeship Grant}, Sorbonne Universit\'e/CNRS (2024).
-  \item \textbf{Merit-Based Scholarship}, Associazione Alunni Almo Collegio Borromeo (2024).
-  \item Funded participation in selected international schools and workshops (2024--2026).
+  \item \textbf{\href{https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science}{Full PhD Scholarship}}, Bocconi University (2025).
+  \item \textbf{Funded research stay}, \href{https://www.corpus.cam.ac.uk/}{Corpus Christi College, Cambridge} (2024).
+  \item \textbf{\href{https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/traineeships-abroad-for-students}{Erasmus+ Traineeship Grant}} for research at \href{https://www.lip6.fr/}{LIP6}, Sorbonne Universit\'e/CNRS (2024).
+  \item \textbf{Merit-Based Scholarship}, \href{https://www.collegioborromeo.it/scholarships/}{Associazione Alunni Almo Collegio Borromeo} (2024).
+  \item \href{https://gianlucacovini.github.io/cv/}{Funded participation in attended schools and workshops} (2024--2026).
 \end{itemize}
 
-\cvsection{Skills}
-\cvsubsection{Programming and Scientific Computing}
-\cvtag{Python}\cvtag{Julia}\cvtag{R}\cvtag{MATLAB}\par
+\cvsection{Skills and Languages}
+\textbf{Programming:} Python, Julia, R, MATLAB.\par
 \smallskip
-\cvtag{NumPy}\cvtag{Pandas}\cvtag{PyTorch}\cvtag{OpenCV}\cvtag{Matplotlib}\par
+\textbf{Scientific computing:} NumPy, pandas, PyTorch, OpenCV, Matplotlib.\par
 \smallskip
-\cvtag{Pyomo}\cvtag{Gurobi}\cvtag{CPLEX}\cvtag{Git}\cvtag{LaTeX}\cvtag{Linux}
-
-\cvsubsection{Languages and Tests}
-\begin{itemize}
-  \item Italian: native.
-  \item English: C1, TOEFL iBT 106/120.
-  \item French: B1, DELF B1.
-  \item GRE: Quantitative 168, Verbal 162.
-\end{itemize}
+\textbf{Optimization and tools:} Pyomo, Gurobi, CPLEX; Git, \LaTeX, Linux.\par
+\smallskip
+\textbf{Languages:} Italian (native), English (C1), French (B1).
 
 \cvsection{Other Activities}
-\compactevent{Member of the Scientific Committee}{Associazione Alumni Taramelli}{2026}{}
-Served on the \textbf{scientific committee} of a secondary-school project.
+\textbf{Scientific Committee Member}, \href{https://www.alumnitaramelli.it/}{Associazione Alumni Taramelli} (2026): project for secondary-school students.
 
 \smallskip
-\compactevent{IT Consultant; Head of IT}{JECO Pavia}{May 2021 -- Sep 2023}{Pavia, Italy}
-Worked on \textbf{digitalization projects for SMEs}; later managed the IT area for one year.
+\textbf{IT Consultant; Head of IT}, \href{https://jecopavia.it/}{JECO Pavia} (2021--2023): digitalization for SMEs and team leadership.
 
 \smallskip
-\compactevent{Auditor and Data Analyst}{JE Italy}{Oct 2022 -- Oct 2023}{}
-Provided \textbf{data analysis} and \emph{audit support} for junior enterprises.
-
-\smallskip
-\textit{Earlier volunteering and organizational activities include Sant'Egidio -- Youth for Peace, Entrepreneurship Club Pavia, and The Most Maiorum.}
+\textbf{Auditor and Data Analyst}, \href{https://jeitaly.org/}{JE Italy} (2022--2023): data analysis and audit support for junior enterprises.
 
 \end{paracol}
 
-\vfill
-\noindent
-{\scriptsize
-\textit{I consent to the processing of my personal data for recruitment purposes in accordance with Regulation (EU) 2016/679 (GDPR).}
-\hfill
-Last updated: \today
-}
-
+\bigskip
+\noindent{\footnotesize
+\href{https://gianlucacovini.github.io/cv/}{\textbf{Extended CV}} and
+\href{https://gianlucacovini.github.io/materials/}{research materials} on my website.
+\hfill Last updated: \today}
 
 \end{document}

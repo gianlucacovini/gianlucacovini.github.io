@@ -17,7 +17,7 @@ This page collects projects and academic reports produced before and during the 
   [Slides]({{ '/assets/files/Thesis/Thesis_presentation.pdf' | relative_url }}){:target="_blank" rel="noopener"}
 
 - **Ewens' Sampling Formula and Applications to the Study of Biodiversity** (Italian)  
-  BSc thesis,  University of Pavia, 2025. Advisor: E. Dolera. <br>
+  BSc thesis,  University of Pavia, 2022. Advisor: E. Dolera. <br>
   → [Thesis (PDF)]({{ '/assets/files/Thesis/TesiSecondaVersione.pdf' | relative_url }}){:target="_blank" rel="noopener"} ·
   [Slides]({{ '/assets/files/Thesis/Presentazione_tesi_triennale-3.pdf' | relative_url }}){:target="_blank" rel="noopener"}
 

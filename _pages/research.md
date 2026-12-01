@@ -19,7 +19,7 @@ author_profile: true
 
 - **Dynamic Parameter Policies for LeadingOnes on Complex State Spaces**  
   *ROADEF — Congress of the French Operations Research Society*,
-  Champs-sur-Marne, March 2025.  
+  Champs-sur-Marne, February 2025.  
   Main results of my MSc thesis, developed during a research stay at
   LIP6, Sorbonne Université/CNRS.  
   [Slides]({{ '/assets/files/Talks/Presentation_ROADEF.pdf' | relative_url }})
