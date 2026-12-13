@@ -1,12 +1,15 @@
 ---
+layout: archive
 title: "Miscellanea"
+description: "Miscellaneous projects and notes by Gianluca Covini."
 permalink: /misc/
-sitemap: false
-robots: "noindex, nofollow"
+author_profile: true
 ---
 
-## [Chatgpt Sanders Peirce]({{ '/misc/chatgpt-sanders-peirce/' | relative_url }})
+## Projects
 
-## [Leggere la città]({{ '/misc/leggere-la-citta/' | relative_url }})
-
-## [Indici dimenticati]({{ '/misc/indici-dimenticati/' | relative_url }})
+- **ChatGPT Sanders Peirce**  
+  Microteaching, PhD BEAT, 14 December 2026.  
+  The epistemology of Charles Sanders Peirce in the age of ChatGPT: creativity, combinatorics, and the verification of ideas.  
+  [Slides]({{ '/assets/files/misc/slide_def_rev.pdf' | relative_url }}){:target="_blank" rel="noopener"} ·
+  [Note (Italian, draft)]({{ '/assets/files/misc/chatgpt_sanders_peirce_note.pdf' | relative_url }}){:target="_blank" rel="noopener"}

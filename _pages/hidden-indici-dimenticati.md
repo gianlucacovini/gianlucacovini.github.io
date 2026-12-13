@@ -1,6 +1,6 @@
 ---
 title: "Indici dimenticati: un pacchetto storico"
-permalink: /misc/indici-dimenticati/
+permalink: /hidden/indici-dimenticati/
 sitemap: false
 robots: "noindex, nofollow"
 ---

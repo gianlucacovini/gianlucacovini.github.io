@@ -1,6 +1,6 @@
 ---
 title: "Chatgpt Sanders Peirce: programma"
-permalink: /misc/chatgpt-sanders-peirce/
+permalink: /hidden/chatgpt-sanders-peirce/
 sitemap: false
 robots: "noindex, nofollow"
 ---

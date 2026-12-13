@@ -1,6 +1,6 @@
 ---
 title: "Leggere la città"
-permalink: /misc/leggere-la-citta/
+permalink: /hidden/leggere-la-citta/
 sitemap: false
 robots: "noindex, nofollow"
 ---
