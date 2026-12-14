@@ -6,7 +6,7 @@ permalink: /misc/
 author_profile: true
 ---
 
-## Projects
+## Side projects
 
 - **ChatGPT Sanders Peirce**  
   The epistemology of Charles Sanders Peirce in the age of ChatGPT
@@ -17,3 +17,5 @@ author_profile: true
   - **Article** (draft, in Italian)  
     *La creatività nell'epoca della sua riproducibilità tecnica*  
     [PDF]({{ '/assets/files/misc/chatgpt_sanders_peirce_note.pdf' | relative_url }}){:target="_blank" rel="noopener"}
+
+*I am not an expert on these topics, so suggestions and corrections are very welcome.*

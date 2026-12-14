@@ -15,7 +15,7 @@ I obtained my **BSc and MSc in Mathematics** from [University of Pavia](https://
 
 **Research interests:** I am interested in studying problems from statistics and computation with tools from calculus of variations, gradient flows and differential geometry.
 
-**Current work:** I am working on variational problems involving <a href="https://arxiv.org/abs/1810.08278" style="color: inherit; text-decoration: none;">Sinkhorn divergence</a>, the debiased version of entropic optimal transport, with motivations from machine learning and numerical analysis.
+**Current work:** I am working on variational problems involving <a href="https://arxiv.org/abs/1810.08278" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Sinkhorn divergence</a>, the debiased version of entropic optimal transport, with motivations from machine learning and numerical analysis.
 
 **Contact:** gianluca.covini@phd.unibocconi.it
 
