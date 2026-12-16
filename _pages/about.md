@@ -9,7 +9,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a second-year PhD student in **Statistics & Computer Science** at [Bocconi University](https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science), advised by [Hugo Lavenant](https://hugolav.github.io/).
+<a href="https://arxiv.org/abs/1810.08278](https://www.jstor.org/stable/27899577?seq=12" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">I</a> am a second-year PhD student in **Statistics & Computer Science** at [Bocconi University](https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science), advised by [Hugo Lavenant](https://hugolav.github.io/).
 
 I obtained my **BSc and MSc in Mathematics** from [University of Pavia](https://matematica.unipv.it/en/homepage/).
 
