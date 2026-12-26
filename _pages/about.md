@@ -9,11 +9,11 @@ redirect_from:
   - /about.html
 ---
 
-<a href="https://www.jstor.org/stable/27899577?seq=12" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">I</a> am a second-year PhD student in **Statistics & Computer Science** at [Bocconi University](https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science), advised by [Hugo Lavenant](https://hugolav.github.io/).
+I am a second-year PhD student in **Statistics & Computer Science** at [Bocconi University](https://www.unibocconi.it/en/programs/phd/phd-statistics-and-computer-science), advised by [Hugo Lavenant](https://hugolav.github.io/).
 
 I obtained my **BSc and MSc in Mathematics** from [University of Pavia](https://matematica.unipv.it/en/homepage/).
 
-**Research interests:** I am interested in studying problems from statistics and computation with tools from calculus of variations, gradient flows and differential geometry.
+**Research interests:** I am interested in problems from analysis, probability and computation through the geometry of spaces of probability measures, especially optimal transport and its entropic regularization.
 
 **Current work:** I am working on variational problems involving <a href="https://arxiv.org/abs/1810.08278" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Sinkhorn divergence</a>, the debiased version of entropic optimal transport, with motivations from machine learning and numerical analysis.
 
