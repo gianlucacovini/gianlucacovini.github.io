@@ -13,7 +13,7 @@ I am a second-year PhD student in **Statistics & Computer Science** at [Bocconi 
 
 I obtained my **BSc and MSc in Mathematics** from [University of Pavia](https://matematica.unipv.it/en/homepage/).
 
-**Research interests:** I am interested in problems from analysis, probability and computation through the geometry of spaces of probability measures, especially optimal transport and its entropic regularization.
+**Research interests:** I am interested in studying problems from analysis, probability and computation through the geometry of spaces of probability measures, especially optimal transport and its entropic regularization.
 
 **Current work:** I am working on variational problems involving <a href="https://arxiv.org/abs/1810.08278" target="_blank" rel="noopener" style="color: inherit; text-decoration: none;">Sinkhorn divergence</a>, the debiased version of entropic optimal transport, with motivations from machine learning and numerical analysis.
 
