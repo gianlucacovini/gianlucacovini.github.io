@@ -14,7 +14,7 @@ author_profile: true
   - **PhD BEAT Microteaching**  
     [Slides]({{ '/assets/files/misc/slide_def_rev.pdf' | relative_url }}){:target="_blank" rel="noopener"}
 
-  - **Article** (draft, in Italian)  
+  - **Article** (in Italian)  
     *La creatività nell'epoca della sua riproducibilità tecnica*  
     [PDF]({{ '/assets/files/misc/chatgpt_sanders_peirce_note.pdf' | relative_url }}){:target="_blank" rel="noopener"}
 
